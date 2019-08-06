@@ -1,1 +1,3 @@
-Welcome to the server wiki!
+欢迎来到 **北京大学实验核物理组** 服务器使用 wiki。
+
+
