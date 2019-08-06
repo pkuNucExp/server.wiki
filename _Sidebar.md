@@ -1,0 +1,5 @@
+* [首页](https://github.com/pkuNucExp/server/wiki)
+* [用户必读](https://github.com/pkuNucExp/server/wiki/UserGuide)
+    * [5分钟上手服务器30](https://github.com/pkuNucExp/server/wiki/5min_for_server30)
+    * [5分钟上手服务器64](https://github.com/pkuNucExp/server/wiki/5min_for_server64)
+* [管理员必读](https://github.com/pkuNucExp/server/wiki/AdminGuide)
